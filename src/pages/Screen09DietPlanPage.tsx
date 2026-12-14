@@ -84,7 +84,7 @@ export function Screen09DietPlanPage() {
         nutrition_notes: nutritionNotes,
         meals,
       });
-      setFeedback(`Diet plan saved for ${activeMember.full_name}. Member can now view it in Screen 4.`);
+      setFeedback(`Diet plan saved for ${activeMember.full_name}. Member can now view it in Workout & Diet Plan.`);
       await refreshDashboard();
     } finally {
       setSaving(false);

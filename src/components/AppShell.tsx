@@ -10,7 +10,6 @@ import {
   ExternalLink,
   LogOut,
   Menu,
-  ShieldCheck,
   UserCheck,
   UserPlus,
   Users,
@@ -122,13 +121,12 @@ const ROLE_LABELS: Record<UserRole, { label: string; color: string }> = {
 export function AppShell({
   title,
   subtitle,
-  screenNumber,
   actions,
   children,
 }: {
   title: string;
   subtitle?: string;
-  screenNumber: number;
+  screenNumber?: number;
   actions?: React.ReactNode;
   children: React.ReactNode;
 }) {
@@ -202,19 +200,10 @@ export function AppShell({
                       }
                     >
                       {({ isActive }) => (
-                        <>
-                          <span className="flex items-center gap-3">
-                            <Icon className={`h-4 w-4 ${isActive ? 'text-black' : 'text-[#39FF14]'}`} />
-                            <span>{item.label}</span>
-                          </span>
-                          <span
-                            className={`text-[10px] font-bold rounded px-1.5 py-0.5 ${
-                              isActive ? 'bg-black/15 text-black' : 'bg-white/5 text-zinc-400'
-                            }`}
-                          >
-                            S{item.screenNum}
-                          </span>
-                        </>
+                        <span className="flex items-center gap-3">
+                          <Icon className={`h-4 w-4 ${isActive ? 'text-black' : 'text-[#39FF14]'}`} />
+                          <span>{item.label}</span>
+                        </span>
                       )}
                     </NavLink>
                   );
@@ -277,13 +266,7 @@ export function AppShell({
                 <Menu className="h-5 w-5" />
               </button>
               <div>
-                <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center gap-1 rounded-md bg-[#39FF14]/15 border border-[#39FF14]/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#39FF14]">
-                    <ShieldCheck className="h-3 w-3" /> Screen {screenNumber} of 11
-                  </span>
-                  <span className="text-xs text-zinc-500 hidden sm:inline">• Iron Force Management Portal</span>
-                </div>
-                <h1 className="mt-1 font-display text-xl sm:text-2xl font-extrabold tracking-tight text-white">
+                <h1 className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-white">
                   {title}
                 </h1>
                 {subtitle && <p className="text-xs sm:text-sm text-zinc-400">{subtitle}</p>}

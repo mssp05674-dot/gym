@@ -64,7 +64,7 @@ export function Screen01LoginPage() {
 
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#39FF14]/15 border border-[#39FF14]/35 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-[#39FF14]">
-              Screen 1 • Secure Role-Based Portal
+              Secure Role-Based Portal
             </span>
             <h1 className="mt-3 font-display text-3xl sm:text-4xl font-black tracking-tight text-white">
               <TiltText text="Gym Management System Login" />

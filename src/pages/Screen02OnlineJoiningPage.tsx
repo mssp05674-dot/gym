@@ -143,7 +143,7 @@ export function Screen02OnlineJoiningPage({ embeddedInPortal = false }: { embedd
               <BrandLogo gymName={gymSettings?.gym_name} />
             </Link>
             <span className="hidden sm:inline-flex rounded-full bg-[#39FF14]/15 border border-[#39FF14]/35 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-[#39FF14]">
-              Screen 2 • Online Joining Portal
+              Online Joining Portal
             </span>
           </div>
           <div className="flex items-center gap-3">
